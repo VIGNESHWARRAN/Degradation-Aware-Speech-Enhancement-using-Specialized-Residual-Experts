@@ -1,4 +1,7 @@
 workflow_diagram.html
 dataset
 .venv
-outputs
+outputs/experiment_01/checkpoints
+outputs/experiment_02/checkpoints
+outputs/experiment_03/checkpoints
+outputs/experiment_04/checkpoints
